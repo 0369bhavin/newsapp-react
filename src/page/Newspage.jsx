@@ -28,16 +28,16 @@ const Newspage = () => {
         )}
 
         {news
-          .filter((item) => item.urlToImage) // ✅ only keep items with an image
+          .filter((item) => item.image_url) // ✅ NewsData.io field
           .map((item, i) => (
             <Newscard
-              key={item.url || i}
+              key={item.link || i}
               details={{
                 title: item.title,
                 description: item.description,
-                url: item.url,
-                urlToImage: item.urlToImage,
-                source: item.source?.name,
+                url: item.link,
+                urlToImage: item.image_url,
+                source: item.source_id,
               }}
             />
           ))}

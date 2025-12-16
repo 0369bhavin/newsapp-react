@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://gnews.io/api/v4/",
+  baseURL: "https://newsdata.io/api/1/",
   timeout: 15000,
 });
 
